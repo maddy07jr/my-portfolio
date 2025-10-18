@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "realtime-dashboard",
+    "title": "Realtime Dashboard",
+    "summary": "Websocket-powered analytics with live charts and role-based access.",
+    "stack": ["Next.js", "TypeScript", "Tailwind", "Socket.IO"],
+    "cover": "/images/projects/dashboard.jpg",
+    "links": {
+      "demo": "https://demo.com",
+      "code": "https://github.com/you/realtime-dashboard"
+    }
+  },
+  {
+    "slug": "ai-portfolio-writer",
+    "title": "AI Portfolio Writer",
+    "summary": "Generates case studies from GitHub issues and commits.",
+    "stack": ["Next.js", "OpenAI", "Supabase"],
+    "cover": "/images/projects/ai-writer.jpg",
+    "links": {
+      "demo": "#",
+      "code": "#"
+    }
+  }
+]
